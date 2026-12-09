@@ -9,8 +9,9 @@ language with Kazakh syntax. Files with the `.kza` extension.
   desktop app with its own title bar, settings and a «Save» dialog)
 
 The grammar highlights keywords, declarations, functions and methods, classes, typed lists
-(`тізім<бүтін>`), function types (`функция(бүтін): бүтін`), anonymous functions, built-in
-functions (drawing, windows, networking, files and dialogs too), strings with escapes, numbers, comments and operators. Kazakh (Cyrillic) identifiers work, because word boundaries use the
+(`тізім<бүтін>`), function types (`функция(бүтін): бүтін`), anonymous functions, modules
+(`жүкте "есеп.kza" ретінде есеп;`, `жаңа есеп.Санауыш()`), built-in functions (drawing,
+windows, networking, files, dialogs and the clipboard too), strings with escapes, numbers, comments and operators. Kazakh (Cyrillic) identifiers work, because word boundaries use the
 Unicode properties `\p{L}` and `\p{N}`.
 
 ## Where it is used
