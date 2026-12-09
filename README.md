@@ -5,11 +5,12 @@ language with Kazakh syntax. Files with the `.kza` extension.
 
 - Grammar: [`grammars/kza.tmLanguage.json`](grammars/kza.tmLanguage.json), scope `source.kza`
 - Samples: [`samples/`](samples): real programs written in current KZA (classes, higher-order
-  functions, loops, lists, text processing, and a window with widgets and anonymous functions)
+  functions, loops, lists, text processing, a window with widgets and anonymous functions, JSON from the internet, and a
+  desktop app with its own title bar, settings and a «Save» dialog)
 
 The grammar highlights keywords, declarations, functions and methods, classes, typed lists
 (`тізім<бүтін>`), function types (`функция(бүтін): бүтін`), anonymous functions, built-in
-functions (drawing and windows too), strings with escapes, numbers, comments and operators. Kazakh (Cyrillic) identifiers work, because word boundaries use the
+functions (drawing, windows, networking, files and dialogs too), strings with escapes, numbers, comments and operators. Kazakh (Cyrillic) identifiers work, because word boundaries use the
 Unicode properties `\p{L}` and `\p{N}`.
 
 ## Where it is used
